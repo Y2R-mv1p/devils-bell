@@ -1,0 +1,12 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="flame" x1="0" y1="0" x2=".3" y2="1">
+      <stop stop-color="#ffae83"/><stop offset=".45" stop-color="#ff725e"/><stop offset="1" stop-color="#ff484b"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#flame)">
+    <path d="M12 9Q17 21 32 24Q25 28 19 38Q10 31 12 9M88 9Q83 21 68 24Q75 28 81 38Q90 31 88 9"/>
+    <path fill-rule="evenodd" d="M43 20a7 7 0 0 1 14 0C90 28 71 51 91 69Q95 75 87 76H13Q5 75 9 69C29 51 10 28 43 20ZM31 44Q29 58 43 58L46 53ZM69 44Q71 58 57 58L54 53Z"/>
+    <path d="M38 81H62A12 12 0 0 1 38 81"/>
+  </g>
+</svg>

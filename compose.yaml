@@ -1,0 +1,13 @@
+services:
+  bell:
+    build: .
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
+    ports:
+      - "127.0.0.1:4317:4317"
+    volumes:
+      - bell-data:/data
+
+volumes:
+  bell-data:

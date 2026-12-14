@@ -1,0 +1,66 @@
+{
+  "name": "devils-bell",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "desktop.cjs",
+  "description": "Daily research overlap alerts for your papers and preprints",
+  "author": "Devil's Bell contributors",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.16"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "desktop": "node scripts/launch.js",
+    "test:ui": "node scripts/browser-test.js",
+    "test": "node --test test/*.test.js",
+    "icons": "node scripts/icons.js",
+    "dist": "npm run icons && electron-builder",
+    "pack:dir": "npm run icons && electron-builder --dir"
+  },
+  "dependencies": {
+    "fast-xml-parser": "5.12.1"
+  },
+  "devDependencies": {
+    "electron": "45.7.0",
+    "electron-builder": "26.18.0",
+    "sharp": "0.34.5",
+    "lucide": "^0.577.0",
+    "playwright-core": "^1.58.0"
+  },
+  "build": {
+    "appId": "io.devilsbell.desktop",
+    "productName": "Devil's Bell",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "desktop.cjs",
+      "server.js",
+      "src/**/*",
+      "public/**/*",
+      "LICENSE",
+      "LICENSE.lucide"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "public/icon.png",
+      "signExecutable": false
+    },
+    "mac": {
+      "target": "dmg",
+      "icon": "public/icon.png",
+      "category": "public.app-category.productivity"
+    },
+    "linux": {
+      "target": "AppImage",
+      "icon": "public/icon.png",
+      "category": "Science"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  }
+}
